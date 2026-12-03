@@ -11,6 +11,16 @@
     
 }
 
+.poster-container-2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 5px;
+    margin-left: auto;
+    margin-right: auto;
+    
+}
+
 
 .poster-image {
     width: 60%;
@@ -18,6 +28,12 @@
     border-radius: 0px;
     border: 8px solid black;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.poster-image-2 {
+    width: 60%;
+    height: auto;
+    border-radius: 0px;
 }
 
 
