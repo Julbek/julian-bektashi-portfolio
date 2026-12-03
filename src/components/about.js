@@ -13,25 +13,22 @@ export default function About({darkModeOn, ViewProject}) {
         <p className="about--text">
 
           {' '}
-          <b className='name'>Julian Bektashi</b> is an experienced designer working with brand identity, digital and print design, and 3D visualisation.
-          He has worked for Clementoni, an international education toys company, producing over 300 product packages that supported global sales and retail growth, including work featured in the London Science Museum.
+          <b className='name'>Julian Bektashi</b> is a Designer and Art Director with over 10 years of experience, working at Percy & Reed, a premium London haircare brand, where he owns art direction and is co-developing the new brand identity.
+
+
           {' '}
         </p>
 
         <p className="about--text">
           {' '}
           {' '}
-          More recently, he led brand and marketing design for mywage, a London payroll tech startup, 
-          and directed a complete rebrand for UKAP Foundation, an educational charity.
+          He has led brand and marketing design for mywage, a payroll tech startup, and designed packaging for 300+ scientific toys at Clementoni, including its Science Museum range. He is also Art Director at UKAP Foundation, an educational charity, and works with professional services and startups as a freelancer.
 
         </p>
 
         <p className="about--text">
           {' '}
-
-          His architecture background (MSc with Distinction, BSc First Class Honours) informs a systems-based approach to 
-          design, building scalable brand identities and digital experiences with deep technical understanding 
-          of web development.
+His architecture background (Master's in architecture)informs a systems-based approach to building scalable brands and digital experiences.
 
         </p>
 
